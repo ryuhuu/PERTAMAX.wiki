@@ -28,6 +28,6 @@
 * ### [PAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Pause)
 * ### [UNPAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Unpause)
 * ### [Tambah Masa Aktif PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Tambah-masa-aktif)
-* ### Cek Info PERTAMAX
+* ### [Cek Info PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Cek-Info)
 * ### [Verif ulang file](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
 * ### Untuk Bot Website langsung ke - [Website Pertamax](https://agent.korepi.com/)
