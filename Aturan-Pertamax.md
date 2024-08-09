@@ -20,7 +20,7 @@
 > 4. Anda dapt mengubah HWID/ Device dalam waktu 7 Hari
 > 5. Pembelian 1 kunci PERTAMAX hanya dapat digunakan untuk 1 Device
 > 6. Dan 1 discord untuk 1 verif kunci tersebut
-> 7. Jika membeli 2 kunci untuk device berbeda silahkan gunakan `Cara Discord` untuk device pertama, dan `Cara Website` untuk device ke dua
+> 7. Jika membeli 2 kunci untuk device berbeda silahkan Ikuti Tutor [`Menggunakan Discord`](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord) untuk device pertama, dan [`Menggunakan Website`](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website) untuk device ke dua
 > 10. Saat game ganti path, korepi/ pertamax akan update (akan mendapatkan kompensasi tambahan waktu Pertamax di saat korepi update*)
 > 9. Pembelian 1 minggu tidak mendapatkan kompensasi, minimal dengan pembelian 1 bulan
 > 10. Jika pengguna PERTAMAX mempausenya, maka tidak akan dapat kompensasi update
@@ -37,4 +37,8 @@
 >
 > - atau bisa ikuti tutorial ini  - Cara tambah masa aktif pertamax
 > 
-> # Jika sudah habis/ tidak ada masa aktif pertamax sebelumnya Bisa ikuti tutorial ini - Claim Kunci Pertamax
+
+> [!TIP]
+> # Jika sudah habis/ tidak ada masa aktif pertamax sebelumnya Bisa ikuti tutorial ini 
+> # - [Claim Kunci Pertamax Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord)
+> # - [Claim Kunci Pertamax Menggunakan Website](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website)
