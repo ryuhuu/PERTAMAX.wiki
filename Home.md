@@ -7,6 +7,7 @@
 ##  [ATURAN PERTAMAX (PENTING !!!)](https://github.com/ryuhuu/PERTAMAX/wiki/Aturan-Pertamax)
 
 # 2. Cara Claim Kunci Petamax/ Tutorial Pemasangan
+- ### Pilih Salah Satu
 
 ***
 
