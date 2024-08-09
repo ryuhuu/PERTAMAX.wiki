@@ -25,9 +25,9 @@
 ***
 
 # 3. Berikut Tutorial Penting lainnya
-* ### PAUSE PERTAMAX
-* ### UNPAUSE PERTAMAX
-* ### Tambah Masa Aktif PERTAMAX
+* ### [PAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Pause)
+* ### [UNPAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Unpause)
+* ### [Tambah Masa Aktif PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Tambah-masa-aktif)
 * ### Cek Info PERTAMAX
-* ### Verif ulang file
+* ### [Verif ulang file](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
 * ### Untuk Bot Website langsung ke - [Website Pertamax](https://agent.korepi.com/)
