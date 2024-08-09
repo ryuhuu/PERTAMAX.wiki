@@ -10,7 +10,7 @@
 
 ***
 
-## ~  [Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord)
+## ~  [Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord) ~
 * Mendapatkan Role PERTAMAX
 * Setelah claim, dapat digunakan di discord maupun website
 * 2 Bot ( `micah-bot-verify` dan `verify-bak` )
