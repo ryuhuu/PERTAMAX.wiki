@@ -4,7 +4,7 @@
 
 ## 1. Sebelum menggunakan alangkah baiknya kalian membaca aturan PERTAMAX Terlebih dahulu
 
-### https://github.com/ryuhuu/PERTAMAX/wiki/Aturan-Pertamax
+#  [ATURAN PERTAMAX (PENTING !!!)](https://github.com/ryuhuu/PERTAMAX/wiki/Aturan-Pertamax)
 
 ## 2. Cara Claim Kunci Petamax/ Tutorial Pemasangan
 
@@ -12,7 +12,7 @@
 
 ## ~  [Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord) ~
 * Mendapatkan Role PERTAMAX
-* Setelah claim, dapat digunakan di discord maupun website
+* Setelah claim, dapat menggunakan bot di discord maupun website
 * 2 Bot ( `micah-bot-verify` dan `verify-bak` )
 * Saat selesai update terkadang bot overload/ tidak dapat di gunakan
 ***
@@ -21,6 +21,6 @@
 - Simple, mudah di pahami
 - Tanpa Discord
 - Bot anti error
-- Setelah claim, tidak dapat digunakan di discord (Hanya bisa melalui website)
+- Setelah claim, tidak dapat menggunakan bot di discord (Hanya bisa melalui bot website)
 ***
 
