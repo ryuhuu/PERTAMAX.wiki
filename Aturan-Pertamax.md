@@ -27,7 +27,7 @@
 > 11. Tutorial/ Verif Hanya digunakan 1x saja, selanjutnya tinggal membuka korepi sampai PERTAMAX habis
 > 12. Jika ingin menggunakan config/ settingan cheat sebelumnya, silahkan pindahkan/ amankan file `config.json` kalian
 > 13. Ketika korepi ada update, hanya butuh file injector terbarunya/ tidak perlu mengulang tutorial - [Download File Terbaru](https://github.com/Cotton-Buds/calculator)
-> 14. Sama dengan verif ulang kuncinya `enc.json`, tidak perlu mengulang tutorial - Tutorial Verif Ulang
+> 14. Sama halnya dengan verif ulang kuncinya `enc.json`, tidak perlu mengulang tutorial - [Tutorial Verif Ulang](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
 > 9. Ikuti tutorial dari awal sampai akhir, agar mudah di pahami
 ------------
 > [!WARNING]
@@ -35,10 +35,10 @@
 >
 > ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/a7948be0-5eda-47f6-a59e-6c7563e82e55)
 >
-> ##  atau bisa ikuti tutorial ini  - Cara tambah masa aktif pertamax
+> ##  atau bisa ikuti tutorial ini  - [Cara tambah masa aktif pertamax](https://github.com/ryuhuu/PERTAMAX/wiki/Tambah-masa-aktif)
 > 
 
 > [!TIP]
-> # Jika sudah habis/ tidak ada masa aktif pertamax sebelumnya Bisa ikuti tutorial ini 
-> # - [Claim Kunci Pertamax Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord)
-> # - [Claim Kunci Pertamax Menggunakan Website](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website)
+> # Jika sudah habis/ tidak ada masa aktif pertamax sebelumnya Bisa ikuti tutorial salah satu di bawah ini 
+> ## - [Claim Kunci Pertamax Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord)
+> ## - [Claim Kunci Pertamax Menggunakan Website](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website)
