@@ -17,7 +17,7 @@
 * Saat selesai update terkadang bot overload/ tidak dapat di gunakan
 ***
 
-## ~ Menggunakan Website
+## ~ [Menggunakan Website](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website) ~
 - Simple, mudah di pahami
 - Tanpa Discord
 - Bot anti error
