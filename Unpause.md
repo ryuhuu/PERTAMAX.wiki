@@ -22,4 +22,4 @@
 >
 >   ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/32093424-4dbd-4523-9b80-62db8622e1ed)
 >
-> 4. Selanjutnya tinggal verif ulang file PERTAMAX - Tutorial Verif File PERTAMAX
+> 4. Selanjutnya tinggal verif ulang file PERTAMAX - [Tutorial Verif File PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
