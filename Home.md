@@ -19,13 +19,15 @@
 ***
 
 ## ~ [Menggunakan Website](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website) ~
-- Simple, mudah di pahami
+- Simpel, mudah di pahami
 - Tanpa Discord
 - Bot anti error
 - Setelah claim, tidak dapat menggunakan bot di discord (Hanya bisa melalui bot website)
 ***
 
-# 3. Setelah pemasangan berhasil, disarankan untuk exclusion foldernya - [Tutorial Exclusion Folder](https://korepi.com/id/guide/virus.html#langkah-1-buka-antivirus)
+# 3. Setelah Mengikuti Tutorial
+* ### Setelah pemasangan berhasil, disarankan untuk exclusion foldernya - [Tutorial Exclusion Folder](https://korepi.com/id/guide/virus.html#langkah-1-buka-antivirus)
+
 
 # 4. Berikut Tutorial Penting lainnya
 * ### [PAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Pause)
@@ -34,3 +36,10 @@
 * ### [Cek Info PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Cek-Info)
 * ### [Verif ulang file](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
 * ### Untuk Bot Website langsung ke - [Website Pertamax](https://agent.korepi.com/)
+
+# 5. Tutorial Lanjutan
+* ### Tutorial Seputar Fitur Korepi - https://korepi.com/id/features/
+
+* ### Panduan Lainnya - https://korepi.com/id/guide/
+
+* ### Tutor Simpel Menggunakan Custom Teleport - [Cara Custom Teleport](https://github.com/ryuhuu/PERTAMAX/wiki/Tutor-Teleport-TP)
