@@ -30,4 +30,4 @@
 * ### Tambah Masa Aktif PERTAMAX
 * ### Cek Info PERTAMAX
 * ### Verif ulang file
-* ### Untuk Tutor Website langsung ke - [Website Pertamax](https://agent.korepi.com/)
+* ### Untuk Bot Website langsung ke - [Website Pertamax](https://agent.korepi.com/)
