@@ -54,7 +54,7 @@ jika bot error gunakan ```verify-bak```
 > 
 > ![7df5d92974ce9727cfcad](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/5b112d56-e98c-49f9-868d-e7b5c0222678)
 
-## 8. Kembali lagi ke Discord ```★⋅micah-bot-verify⋅★``` - https://discord.com/channels/1069057220802781265/1203687333107335198
+## 8. Kembali lagi ke Discord ```★⋅micah-bot-verify⋅★``` - atau `verify-bak`
 
 - lalu klik ```(Get verification file)```
   
@@ -66,9 +66,10 @@ jika bot error gunakan ```verify-bak```
 ## 9. Jika Submit berhasil maka bot akan mengirimkan kalian file yg berisi kunci untuk di gunakan, Lalu download filenya di sebelah kanan bawah file
 ![18b7300d3a79b44d6db8c](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/d336d28e-4985-4a89-be20-9dd42e9bfa33)
 ## 10. Letakkan file yg barusan kita download (enc.json) ke dalam folder korepinya
-![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/786114d7-c4eb-41dc-90ce-87acbd434ae1)
 > [!WARNING]
 > Jika ada enc.json sebelumnya, mohon di ganti dengan enc.json baru
+> 
+> ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/786114d7-c4eb-41dc-90ce-87acbd434ae1)
 
 ## 11. Jalankan file krp (........ .exe) terbaru
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/fb357715-fc29-4385-9b46-d53de4b30359)
@@ -80,5 +81,3 @@ ________________________________________________________________________________
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/6931073c-c141-4b5f-bae2-f1a576f682da)
 ## Buka Menu?
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/a55d597e-807b-45fa-a58d-6b9c6ea30ed5)
-
-# Jika ada kendala error atau lainnya bisa hubungi saya 
