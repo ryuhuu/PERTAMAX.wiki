@@ -25,7 +25,9 @@
 - Setelah claim, tidak dapat menggunakan bot di discord (Hanya bisa melalui bot website)
 ***
 
-# 3. Berikut Tutorial Penting lainnya
+# 3. Setelah pemasangan berhasil, disarankan untuk exclusion foldernya - [Tutorial Exclusion Folder](https://korepi.com/id/guide/virus.html#langkah-1-buka-antivirus)
+
+# 4. Berikut Tutorial Penting lainnya
 * ### [PAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Pause)
 * ### [UNPAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Unpause)
 * ### [Tambah Masa Aktif PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Tambah-masa-aktif)
