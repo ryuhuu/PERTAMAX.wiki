@@ -35,7 +35,7 @@
 >
 > ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/a7948be0-5eda-47f6-a59e-6c7563e82e55)
 >
-> - atau bisa ikuti tutorial ini  - Cara tambah masa aktif pertamax
+> ##  atau bisa ikuti tutorial ini  - Cara tambah masa aktif pertamax
 > 
 
 > [!TIP]
