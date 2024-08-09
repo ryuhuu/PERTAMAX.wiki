@@ -24,7 +24,7 @@
 
 
 
-# 4. Selanjutnya, silahkan buka file korepi yg sudah di ektrak tadi
+## 4. Selanjutnya, silahkan buka file korepi yg sudah di ektrak tadi
 
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/3c177878-a5ba-4293-80e8-461d17183fb9)
 
