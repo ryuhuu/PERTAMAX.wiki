@@ -80,4 +80,5 @@ ________________________________________________________________________________
 ## Dan BRRrr, korepi siap di gunakan
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/6931073c-c141-4b5f-bae2-f1a576f682da)
 ## Buka Menu?
-![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/a55d597e-807b-45fa-a58d-6b9c6ea30ed5)
+![gambar](https://github.com/user-attachments/assets/5e41d78a-120d-430e-abd7-6c82c721785a)
+
