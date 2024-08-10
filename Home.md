@@ -19,7 +19,7 @@
 ***
 
 ## ~ [Menggunakan Website](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website) ~
-- Simpel, mudah di pahami
+- Simpel, minimalis
 - Tanpa Discord
 - Bot anti error
 - Setelah claim, tidak dapat menggunakan bot di discord (Hanya bisa melalui bot website)
