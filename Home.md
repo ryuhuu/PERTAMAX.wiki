@@ -25,7 +25,7 @@
 - Setelah claim, tidak dapat menggunakan bot di discord (Hanya bisa melalui bot website)
 ***
 
-# 3. Setelah Mengikuti Tutorial
+# 3. Setelah Mengikuti Tutorial (Saran)
 * ### Setelah pemasangan berhasil, disarankan untuk exclusion foldernya - [Tutorial Exclusion Folder](https://korepi.com/id/guide/virus.html#langkah-1-buka-antivirus)
 
 
