@@ -18,7 +18,7 @@
 > 1. Jangan lupa matikan antivirus/ devender sebelum menginstall
 > 2. Setelah menggunakan pause, dapat di pause kembali setelah 30 hari
 > 3. Key akan berjalan apabila sudah di kaitkan
-> 4. Anda dapat mengubah HWID/ Device dalam waktu 7 Hari - [Tutor Ganti HWID/ Ganti Device)](https://github.com/ryuhuu/PERTAMAX/wiki/Ubah-HWID--Ganti-Device)
+> 4. Anda dapat mengubah HWID/ Device dalam waktu 7 Hari - [Tutor Ganti HWID/ Ganti Device](https://github.com/ryuhuu/PERTAMAX/wiki/Ubah-HWID--Ganti-Device)
 > 5. Pembelian 1 kunci PERTAMAX hanya dapat digunakan untuk 1 Device
 > 6. Dan 1 discord untuk 1 verif kunci tersebut
 > 7. Jika membeli 2 kunci untuk device berbeda silahkan Ikuti Tutor [`Menggunakan Discord`](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord) untuk device pertama, dan [`Menggunakan Website`](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Website) untuk device ke dua
