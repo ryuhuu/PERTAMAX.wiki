@@ -1,4 +1,8 @@
 # 🔹 Ganti HWID/ Ganti Device
+
+> [!CAUTION]
+> Hanya bisa ganti 1x dalam 7 hari
+
 1. Pergi ke ```micah-bot-verify``` atau `verify-bak`
 2. klik tombol (Change HWID)
 
