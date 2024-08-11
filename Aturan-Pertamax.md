@@ -10,6 +10,7 @@
 > 
 > misalnya, anda membeli 1 bulan = pause 1x, atau beli 6 bulan = 6x pause kunci pertamax
 > - pembelian 1 minggu tidak dapat pause
+> - Pause = mempause waktu PERTAMAX 
 
 -----------------------------
 > [!NOTE]
