@@ -8,4 +8,4 @@
 
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/b03cb3e1-e409-4a44-84d6-7fb3a7b1b783)
 
- 4. Selanjutnya Verif Ulang file PERTAMAX - [Cara Verif Pertamax](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
+ 4. Selanjutnya Verif Ulang file PERTAMAX di Device baru anda - [Cara Verif Pertamax](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
