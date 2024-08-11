@@ -35,6 +35,7 @@
 * ### [Tambah Masa Aktif PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Tambah-masa-aktif)
 * ### [Cek Info PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Cek-Info)
 * ### [Verif ulang file](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
+* ### [Ganti Device/ Ganti HWID](https://github.com/ryuhuu/PERTAMAX/wiki/Ubah-HWID--Ganti-Device)
 * ### Untuk Bot Website langsung ke - [Website Pertamax](https://agent.korepi.com/)
 
 # 5. Tutorial Lanjutan
