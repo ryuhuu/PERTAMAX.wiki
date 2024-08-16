@@ -25,11 +25,12 @@
 > 10. Saat game ganti path, korepi/ pertamax akan update (akan mendapatkan kompensasi tambahan waktu Pertamax di saat korepi update*)
 > 9. Pembelian 1 minggu tidak mendapatkan kompensasi, minimal dengan pembelian 1 bulan
 > 10. Jika pengguna PERTAMAX mempausenya, maka tidak akan dapat kompensasi update
-> 11. Tutorial/ Verif Hanya digunakan 1x saja, selanjutnya tinggal membuka korepi sampai PERTAMAX habis
-> 12. Jika ingin menggunakan config/ settingan cheat sebelumnya, silahkan pindahkan/ amankan file `config.json` kalian
-> 13. Ketika korepi ada update, hanya butuh file injector terbarunya/ tidak perlu mengulang tutorial - [Download File Terbaru](https://github.com/Cotton-Buds/calculator)
-> 14. Sama halnya dengan verif ulang kuncinya `enc.json`, tidak perlu mengulang tutorial - [Tutorial Verif Ulang](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
-> 9. Ikuti tutorial dari awal sampai akhir, agar mudah di pahami
+> 11. Jika pertamax akan habis saat waktu update/ korepi sedang update, lebih baik di pause (tidak akan mendapat kompensasi)
+> 12. Tutorial/ Verif Hanya digunakan 1x saja, selanjutnya tinggal membuka korepi sampai PERTAMAX habis
+> 13. Jika ingin menggunakan config/ settingan cheat sebelumnya, silahkan pindahkan/ amankan file `config.json` kalian
+> 14. Ketika korepi ada update, hanya butuh file injector terbarunya/ tidak perlu mengulang tutorial - [Download File Terbaru](https://github.com/Cotton-Buds/calculator)
+> 15. Sama halnya dengan verif ulang kuncinya `enc.json`, tidak perlu mengulang tutorial - [Tutorial Verif Ulang](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
+> 16. Ikuti tutorial dari awal sampai akhir, agar mudah di pahami
 ------------
 > [!WARNING]
 > ## Jika Sebelumnya masih memiliki masa aktif pertamax, dapat di tambahkan melalui tombol `stak card`
