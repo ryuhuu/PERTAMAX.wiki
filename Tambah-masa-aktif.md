@@ -1,4 +1,8 @@
 # 🔹 Gabungin/ Tambah masa berlaku Key
+> [!CAUTION]
+> - jika sebelumnya masih ada masa aktif PERTAMAX gunakan cara ini
+> - jika sudah habis/ tidak mempunyai PERTAMAX sebelumnya, tidak bisa menggunakan cara ini
+
 1. Pergi ke ```micah-bot-verify``` atau `verify-bak`
 2. klik tombol (Stack Card(subscription time))
 
