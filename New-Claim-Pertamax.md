@@ -21,7 +21,7 @@
 
 ## Caranya gmn bg?
 - Klik Get Verification File
-- Paste HWID kalian - Cara cek HWID
+- Paste HWID kalian - [Cara Cek HWID](https://github.com/ryuhuu/PERTAMAX/wiki/Cara-Cek-HWID%3F)
 - Lalu klik download
 
 ![gambar](https://github.com/user-attachments/assets/fc7b0c8b-c9e4-4ab5-aba7-3fdfee745149)
