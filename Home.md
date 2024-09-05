@@ -22,6 +22,7 @@
 - Simpel, minimalis
 - Tanpa Discord
 - Bot anti error
+- tidak mendapatkan role PERTAMAX (tidak masalah)
 - Setelah claim, tidak dapat menggunakan bot di discord (Hanya bisa melalui bot website)
 ***
 
