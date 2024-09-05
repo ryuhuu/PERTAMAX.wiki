@@ -11,7 +11,7 @@
 
 ***
 
-## ~  [Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Simple-Guide-PERTAMAX) ~
+## ~  [Menggunakan Discord](https://github.com/ryuhuu/PERTAMAX/wiki/Menggunakan-Discord) ~
 * Mendapatkan Role PERTAMAX
 * Setelah claim, dapat menggunakan bot di discord maupun website
 * 2 Bot ( `micah-bot-verify` dan `verify-bak` )
