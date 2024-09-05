@@ -21,7 +21,7 @@
 - # Exclusion folder jika ingin aktifkan Windows Security - [Cara EXCLUSION Folder](https://korepi.com/id/guide/virus.html)
 ![gambar](https://github.com/user-attachments/assets/31166cf9-8de2-4cab-a525-ba9b2b825b64)
 
-- # Silahkan ke link - https://profile.korepi.com/profile
+- # Silahkan ke link - https://profile.korepi.com/
 ![gambar](https://github.com/user-attachments/assets/a8695fe6-1693-49fa-8d9a-e21dd3e20792)
 
 # 1. Bind Key 
