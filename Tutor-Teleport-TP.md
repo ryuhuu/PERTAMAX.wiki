@@ -1,5 +1,5 @@
 # 1. Download filenya dulu 
-- Males nyari? checkout di websiteku - [Ryuhuu Store](https://lynk.id/ryuhuu/page/software-plug-in)
+- Males nyari? checkout di websiteku - [Ryuhuu Store](https://lynk.id/ryuhuu/g6KVNXk)
 
 # 2. Download yg di butuhkan/ All in One (Semuanya)
 
