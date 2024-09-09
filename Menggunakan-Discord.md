@@ -50,7 +50,8 @@
 
 ## 6. Selanjutnya, silahkan buka file korepi yg sudah di ektrak tadi
 > Untuk mengetahui HWID perangkat
-![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/3c177878-a5ba-4293-80e8-461d17183fb9)
+>
+>![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/3c177878-a5ba-4293-80e8-461d17183fb9)
 ## 7. Setelah itu akan muncul CMD yg bertuliskan HWID anda, dan secara otomatis HWID anda akan tercopy sendiri
 > [!TIP]
 >  jika tidak muncul HWID, dimohon hapus file `enc.json` sebelumnya terlebih dahulu
