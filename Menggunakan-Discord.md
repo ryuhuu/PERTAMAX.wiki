@@ -7,33 +7,31 @@
 > [!TIP]
 > Silahkan Join Server terlebih dahulu dan verif agar tidak terkick oleh bot - https://discord.gg/cottonbuds
 > 
-> klik tombol verif di - https://discord.com/channels/1069057220802781265/1075789470789546024
+> klik tombol verif di - https://discord.com/channels/1251244897021722735/1251244897474842675/1275034670597406763
 > 
 > lalu ikuti sampai terverif
-## 1. Matikan WinDev atau Anti Virus lainnya pada Windows kalian terlebih dahulu
+- # Matikan Protection atau AntiVirus lainnya pada Windows kalian terlebih dahulu
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/627185c0-00d7-443b-86ca-a5ffed4361ca)
-## 2. Setelah itu silahkan download file korepinya - https://github.com/Cotton-Buds/calculator
-
-- klik bagian Releases
-  
-![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/e945004c-ef57-40e6-ab6c-6ab0014a6053)
-- lalu klik paling atas (v.........  .zip)
-  
-![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/523bf702-a1b1-4bb3-b41c-6d60561aab54)
-## 3. Extrak file tersebut, jika ingin rapi masukkan ke dalam folder 
-
-> [!CAUTION]
->  dengan catatan jangan menggunakan simbol pada nama folder, karna itu tidak akan bisa terdeteksi pada langkah selanjutnya
-
+- # Download Korepi - https://github.com/Cotton-Buds/calculator/releases/tag/gi
 > [!NOTE]
-> saat ada update baru file korepi silahkan langsung ektrak di folder sini, lalu hapus file lama ( ..... .exe)
-> ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/2d3d1408-7be9-48eb-b2c5-170163b7280c)
+> - Klik paling atas/ Terbaru
+![gambar](https://github.com/user-attachments/assets/317137c8-1fde-44ba-8a8a-034114cf2eb4)
+
+- # Extrak semua (agar rapi masukkan ke folder)
+![gambar](https://github.com/user-attachments/assets/58b77cf5-447d-48f6-a3b8-08df6d0dd563)
+
+- # Exclusion folder jika ingin aktifkan Windows Security - [Cara EXCLUSION Folder](https://korepi.com/id/guide/virus.html)
+![gambar](https://github.com/user-attachments/assets/31166cf9-8de2-4cab-a525-ba9b2b825b64)
 
 
-## 4. Silahkan menuju ```★⋅micah-bot-verify⋅★``` (channel) di server
-jika bot error gunakan ```verify-bak```
+## 4. Silahkan menuju ```Verif``` (channel) di server
+> [!TIP]
+> - Pilih salah satu
+>
+>![gambar](https://github.com/user-attachments/assets/22f3cc67-6ba8-4e78-bb69-aef60e12c46a)
 - lalu klik ```绑定卡密(Bind card str)```
-![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/f873f5d8-220d-4bbc-8444-170e26254ae3)
+
+![gambar](https://github.com/user-attachments/assets/c4564a02-48c8-447d-8c78-28dbb06cf6b7)
 ## 5. Lalu akan muncul seperti ini
 - silahkan paste Key/ Kunci yang sudah saya berikan, pada bagian atas dan bawah
 
@@ -44,6 +42,10 @@ jika bot error gunakan ```verify-bak```
 > [!IMPORTANT]
 > jika bot mengirim pesan seperti ini, maka anda sudah berhasil menggunakan kuncinya
 >![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/da1d510d-a437-4ab5-80f4-58597de4af81)
+>
+> atau
+>
+>![gambar](https://github.com/user-attachments/assets/1adb7da3-0eee-4e91-87bc-04399b3cc4ce)
 
 
 ## 6. Selanjutnya, silahkan buka file korepi yg sudah di ektrak tadi
