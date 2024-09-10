@@ -38,7 +38,7 @@
 * ### [Cek Info PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Cek-Info)
 * ### [Verif ulang file](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
 * ### [Ganti Device/ Ganti HWID](https://github.com/ryuhuu/PERTAMAX/wiki/Ubah-HWID--Ganti-Device)
-* ### Untuk Bot Website Baru bisa cek di - [Website Pertamax Baru](https://github.com/ryuhuu/PERTAMAX/wiki)
+* ### Untuk Bot Website Baru bisa cek di - [Website Pertamax Baru](https://github.com/ryuhuu/PERTAMAX/wiki/New-Claim-Pertamax)
 * ### Untuk Bot Website Lama langsung ke - [Website Pertamax Lama](https://profile.korepi.com/)
 
 # 5. Tutorial Lanjutan
