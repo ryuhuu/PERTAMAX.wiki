@@ -2,7 +2,7 @@
 >  # 1. Langkah Paling Penting, HAPUS `enc.json` yang ada di folder korepi
 > 
 >![gambar](https://github.com/user-attachments/assets/35c7cbcb-fac5-467a-8117-360be055682c)
-> - Pastikan injector versi terbaru - [Download Krp Terbaru](https://github.com/Cotton-Buds/calculator)
+> - Pastikan injector versi terbaru - [Download Krp Terbaru](https://github.com/Cotton-Buds/calculator/releases/tag/gi)
 > - Hapus injector lama dan ganti yg tebaru 
 > - Hapus `enc.json` 
 > - Selain file tersebut, tidak perlu di hapus
