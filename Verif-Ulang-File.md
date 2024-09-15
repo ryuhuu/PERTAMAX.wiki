@@ -3,6 +3,7 @@
 > 
 >![gambar](https://github.com/user-attachments/assets/35c7cbcb-fac5-467a-8117-360be055682c)
 > - Pastikan injector versi terbaru - [Download Krp Terbaru](https://github.com/Cotton-Buds/calculator/releases/tag/gi)
+> - extrak semuanya
 > - Hapus injector lama dan ganti yg tebaru 
 > - Hapus `enc.json` 
 > - Selain file tersebut, tidak perlu di hapus
@@ -31,6 +32,14 @@
 # 7. Letakkan file yg barusan kita download (enc.json) ke dalam folder korepinya
 
  ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/786114d7-c4eb-41dc-90ce-87acbd434ae1)
+
+- ## Run as Admin `envSetting(first run this for admin).exe`
+
+![gambar](https://github.com/user-attachments/assets/2f033eba-66b5-40b3-bf70-d5013b016d6b)
+
+- tunggu 5 menit, lalu tutup
+![gambar](https://github.com/user-attachments/assets/df0bfb06-a895-40bf-868b-0ba3cf890812)
+
 
 # 8. Jalankan injector krp (........ .exe) terbaru
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/fb357715-fc29-4385-9b46-d53de4b30359)
