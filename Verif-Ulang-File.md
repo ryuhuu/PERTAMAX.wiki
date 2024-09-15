@@ -14,11 +14,14 @@
 
  ![7df5d92974ce9727cfcad](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/5b112d56-e98c-49f9-868d-e7b5c0222678)
 
-# 4. Lanjut ke Discord ```★⋅micah-bot-verify⋅★``` atau `verify-bak`
+# 4. Lanjut ke Discord 
+ - pergi ke⁠🔐｜verification atau  ⁠🔐｜bak-verification
+
+![gambar](https://github.com/user-attachments/assets/ef100780-3b81-4ace-8468-9ca1fd9c096f)
 
 - lalu klik ```(Get verification file)```
   
-![cc54b09f6126f621d82fa](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/f0ced2dc-3ae9-490c-b91d-b2d6c3204517)
+![gambar](https://github.com/user-attachments/assets/3a2eda80-f865-4641-b1fc-8f535f2fa4cb)
 
 # 5. Dan akan muncul Verify Input, lalu paste HWID yg sudah otomatis tercopas tadi
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/dc1d1b46-9059-434a-b964-fd588ef7277c)
@@ -31,6 +34,11 @@
 
 # 8. Jalankan injector krp (........ .exe) terbaru
 ![gambar](https://github.com/ryuhuu/Cara-Pemakaian-Kunci-Pertamax/assets/136698330/fb357715-fc29-4385-9b46-d53de4b30359)
+
+> [!CAUTION]
+> # Jika ada error, silahkan ikuti panduan yang ada di sini > [Mengatasi Error yang sering terjadi](https://discord.com/channels/1251244897021722735/1282267184772681833/1282267184772681833)
+>
+>![gambar](https://github.com/user-attachments/assets/f5659988-ec09-4bc5-9b46-87386ce87e04)
 
 ________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 ## Dan BRRrr, korepi siap di gunakan
