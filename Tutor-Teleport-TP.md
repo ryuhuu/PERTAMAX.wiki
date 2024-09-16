@@ -1,6 +1,6 @@
 # 1. Download filenya dulu 
-- Download File Teleport - By Grandpa
-
+- [Download File Teleport - By Grandpa's
+](https://discord.com/channels/1251244897021722735/1275308373361033217/1275308373361033217)
 # 2. Download yg di butuhkan/ All in One (Semuanya)
 
 # 3. Lalu extrak 
