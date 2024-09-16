@@ -1,6 +1,6 @@
  # Tutorial PERTAMAX Lainnya
 * ### [Cara Update KOREPI (PERTAMAX)](https://github.com/ryuhuu/PERTAMAX/wiki/Update-dan-Verif-Ulang-File)
-* ### [Verif ulang file (enc.json)](https://github.com/ryuhuu/PERTAMAX/wiki/Verif-Ulang-File)
+* ### [Verif ulang file (enc.json)](https://github.com/ryuhuu/PERTAMAX/wiki/Update-dan-Verif-Ulang-File)
 * ### [Cek Masa aktif PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Cek-Info)
 * ### [PAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Pause)
 * ### [UNPAUSE PERTAMAX](https://github.com/ryuhuu/PERTAMAX/wiki/Unpause)
